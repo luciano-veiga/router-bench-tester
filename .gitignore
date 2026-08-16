@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+router_tests.db
+*.egg-info/
+.env
